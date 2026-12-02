@@ -1597,7 +1597,7 @@ This kind of conversion(!!) into boolean works also in JavaScript and PHP
 
 ## Bitwise operators
 
-<h1><p align="center";>~ and ~~ - tilde and double tidle</p></h1>
+<h1><p align="center";>~ and ~~ - tilde and double tilde</p></h1>
 The tilde symbol (~) is used in programming languages for various purposes, primarily related to bitwise operations and sometimes as a mathematical operator for negation or complementing values. 
 Bitwise NOT Operator (~):
 In many programming languages, the tilde (~) is used as a bitwise NOT operator. It performs a bitwise negation operation, which means it flips the bits of a binary number, changing each 0 to 1 and each 1 to 0.
@@ -1924,7 +1924,7 @@ path = r'C:\Program Files'  # This is a raw string
 
 ## Separator
 
-<h1><p align="center";>_ - separator or underscore</p></h1>
+<h1><p align="center";>_ , __ - separator or underscore AND double underscore(Dunder)</p></h1>
 In programming, the underscore symbol (_) is used for various purposes, and its specific meaning and usage can differ depending on the programming language. 
     Variable Naming Conventions:
         As a Placeholder: In many programming languages, the underscore is used as a placeholder or throwaway variable name when you need to ignore or discard a variable. It's often used in situations where a variable is required for syntactic reasons but its value is not needed.
@@ -1965,6 +1965,62 @@ Library-Specific Use:
 Internationalization and Translation:
     In some software development contexts, the underscore may be used as a separator in file and directory names to facilitate internationalization and translation efforts.
     Example in file naming: my_app_en_US.properties
+
+
+When a variable or method name starts with two underscores, Python changes its internal name to help prevent accidental access or conflicts in subclasses.
+
+Example in Python:
+
+```python
+class Person:
+    def __init__(self):
+        self.__password = "secret"
+
+Here, __password is internally renamed to _Person__password.
+```
+
+3. Special Variables and Attributes
+
+Python uses double underscores for certain built-in variables and attributes.
+
+Example in Python:
+
+```python
+print(__name__)
+```
+
+The variable __name__ contains the name of the current module. When a Python file is run directly, its value is usually "__main__".
+
+4. Built-in Special Methods
+
+Python has many predefined special methods that use double underscores.
+
+Examples:
+
+```python
+__len__()    # Returns the length of an object
+__str__()    # Returns a string representation
+__repr__()   # Returns an official string representation
+__add__()    # Defines addition behavior
+__eq__()     # Defines equality comparison
+```
+
+5. Library-Specific Usage
+
+Some programming languages, libraries, and frameworks use double underscores for special naming conventions, configuration options, or internal methods.
+
+Example in Python:
+
+```
+class Example:
+    def __init__(self):
+        self.__value = 100
+```
+
+Double underscores can have different meanings depending on the programming language and context.
+
+Important: In Python, names with double underscores at both the beginning and end (such as __init__) are generally reserved for special methods and attributes. They should not normally be used for ordinary variable names.
+    
 
 ## Escape characters
 
